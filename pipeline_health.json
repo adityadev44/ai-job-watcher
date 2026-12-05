@@ -29,7 +29,7 @@
       0
     ],
     "last_fetched": 0,
-    "zero_streak": 2789
+    "zero_streak": 2790
   },
   "aercap": {
     "recent_counts": [
@@ -93,7 +93,7 @@
       0
     ],
     "last_fetched": 0,
-    "zero_streak": 170
+    "zero_streak": 171
   },
   "oman_air": {
     "recent_counts": [
@@ -109,7 +109,7 @@
       0
     ],
     "last_fetched": 0,
-    "zero_streak": 2736
+    "zero_streak": 2737
   },
   "avolon": {
     "recent_counts": [
@@ -125,7 +125,7 @@
       0
     ],
     "last_fetched": 0,
-    "zero_streak": 2792
+    "zero_streak": 2793
   },
   "magnetic": {
     "recent_counts": [
@@ -157,7 +157,7 @@
       0
     ],
     "last_fetched": 0,
-    "zero_streak": 83
+    "zero_streak": 84
   },
   "kuwait_airways": {
     "recent_counts": [
@@ -205,7 +205,7 @@
       0
     ],
     "last_fetched": 0,
-    "zero_streak": 64
+    "zero_streak": 65
   },
   "saesl": {
     "recent_counts": [
@@ -229,8 +229,8 @@
       10,
       10,
       10,
-      10,
       0,
+      10,
       10,
       10,
       10,
@@ -326,8 +326,8 @@
       39,
       39,
       39,
-      39,
       0,
+      39,
       39,
       39,
       39
@@ -469,14 +469,14 @@
       139,
       139,
       139,
-      139,
       0,
       139,
       139,
       139,
-      139
+      139,
+      136
     ],
-    "last_fetched": 139,
+    "last_fetched": 136,
     "zero_streak": 0
   },
   "fltechnics": {
@@ -493,7 +493,7 @@
       0
     ],
     "last_fetched": 0,
-    "zero_streak": 1240
+    "zero_streak": 1241
   },
   "aar": {
     "recent_counts": [
@@ -525,7 +525,7 @@
       0
     ],
     "last_fetched": 0,
-    "zero_streak": 1175
+    "zero_streak": 1176
   },
   "boeing": {
     "recent_counts": [
@@ -562,7 +562,6 @@
   "rolls_royce": {
     "recent_counts": [
       207,
-      207,
       203,
       203,
       203,
@@ -570,6 +569,7 @@
       207,
       207,
       204,
+      207,
       207
     ],
     "last_fetched": 207,
@@ -594,7 +594,7 @@
   "qatar": {
     "recent_counts": [
       134,
-      134,
+      135,
       135,
       135,
       135,
