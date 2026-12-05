@@ -1,9 +1,9 @@
 {
   "gatelesis": {
     "recent_counts": [
-      64,
       61,
       62,
+      63,
       63,
       63,
       63,
@@ -29,7 +29,7 @@
       0
     ],
     "last_fetched": 0,
-    "zero_streak": 2780
+    "zero_streak": 2781
   },
   "aercap": {
     "recent_counts": [
@@ -93,7 +93,7 @@
       0
     ],
     "last_fetched": 0,
-    "zero_streak": 160
+    "zero_streak": 161
   },
   "oman_air": {
     "recent_counts": [
@@ -109,7 +109,7 @@
       0
     ],
     "last_fetched": 0,
-    "zero_streak": 2727
+    "zero_streak": 2728
   },
   "avolon": {
     "recent_counts": [
@@ -125,7 +125,7 @@
       0
     ],
     "last_fetched": 0,
-    "zero_streak": 2782
+    "zero_streak": 2783
   },
   "magnetic": {
     "recent_counts": [
@@ -173,7 +173,7 @@
       0
     ],
     "last_fetched": 0,
-    "zero_streak": 2117
+    "zero_streak": 2118
   },
   "emirates": {
     "recent_counts": [
@@ -183,7 +183,7 @@
       108,
       108,
       108,
-      108,
+      100,
       100,
       100,
       100
@@ -205,7 +205,7 @@
       0
     ],
     "last_fetched": 0,
-    "zero_streak": 56
+    "zero_streak": 57
   },
   "saesl": {
     "recent_counts": [
@@ -261,7 +261,7 @@
       110,
       110,
       110,
-      110,
+      109,
       109,
       109,
       109,
@@ -353,7 +353,7 @@
   },
   "air_india": {
     "recent_counts": [
-      12,
+      11,
       11,
       11,
       11,
@@ -433,11 +433,11 @@
   },
   "standardaero": {
     "recent_counts": [
-      276,
       275,
       270,
       270,
       270,
+      271,
       271,
       271,
       271,
@@ -465,13 +465,13 @@
   },
   "ammroc": {
     "recent_counts": [
-      150,
       139,
       139,
       139,
       139,
       139,
       125,
+      139,
       139,
       139,
       139
@@ -493,7 +493,7 @@
       0
     ],
     "last_fetched": 0,
-    "zero_streak": 1231
+    "zero_streak": 1232
   },
   "aar": {
     "recent_counts": [
@@ -525,7 +525,7 @@
       0
     ],
     "last_fetched": 0,
-    "zero_streak": 1167
+    "zero_streak": 1168
   },
   "boeing": {
     "recent_counts": [
@@ -565,8 +565,8 @@
       203,
       203,
       203,
-      203,
       205,
+      207,
       207,
       207,
       207,
@@ -599,9 +599,9 @@
       136,
       136,
       136,
-      136,
       133,
       133,
+      134,
       134
     ],
     "last_fetched": 134,
@@ -626,10 +626,10 @@
   "delta": {
     "recent_counts": [
       139,
-      139,
       138,
       138,
       138,
+      137,
       137,
       137,
       137,
