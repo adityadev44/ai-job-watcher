@@ -29,7 +29,7 @@
       0
     ],
     "last_fetched": 0,
-    "zero_streak": 2783
+    "zero_streak": 2784
   },
   "aercap": {
     "recent_counts": [
@@ -93,7 +93,7 @@
       0
     ],
     "last_fetched": 0,
-    "zero_streak": 163
+    "zero_streak": 164
   },
   "oman_air": {
     "recent_counts": [
@@ -125,7 +125,7 @@
       0
     ],
     "last_fetched": 0,
-    "zero_streak": 2785
+    "zero_streak": 2786
   },
   "magnetic": {
     "recent_counts": [
@@ -157,7 +157,7 @@
       0
     ],
     "last_fetched": 0,
-    "zero_streak": 76
+    "zero_streak": 77
   },
   "kuwait_airways": {
     "recent_counts": [
@@ -173,7 +173,7 @@
       0
     ],
     "last_fetched": 0,
-    "zero_streak": 2120
+    "zero_streak": 2121
   },
   "emirates": {
     "recent_counts": [
@@ -205,7 +205,7 @@
       0
     ],
     "last_fetched": 0,
-    "zero_streak": 59
+    "zero_streak": 60
   },
   "saesl": {
     "recent_counts": [
@@ -434,7 +434,7 @@
   "standardaero": {
     "recent_counts": [
       270,
-      270,
+      271,
       271,
       271,
       271,
@@ -467,8 +467,8 @@
     "recent_counts": [
       139,
       139,
-      139,
       125,
+      139,
       139,
       139,
       139,
@@ -493,7 +493,7 @@
       0
     ],
     "last_fetched": 0,
-    "zero_streak": 1234
+    "zero_streak": 1235
   },
   "aar": {
     "recent_counts": [
@@ -562,7 +562,6 @@
   "rolls_royce": {
     "recent_counts": [
       203,
-      203,
       205,
       207,
       207,
@@ -570,6 +569,7 @@
       207,
       207,
       207,
+      203,
       203
     ],
     "last_fetched": 203,
@@ -596,12 +596,12 @@
       136,
       136,
       136,
-      136,
       133,
       133,
       134,
       134,
       134,
+      135,
       135
     ],
     "last_fetched": 135,
@@ -626,7 +626,7 @@
   "delta": {
     "recent_counts": [
       138,
-      138,
+      137,
       137,
       137,
       137,
