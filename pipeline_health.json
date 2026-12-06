@@ -29,7 +29,7 @@
       0
     ],
     "last_fetched": 0,
-    "zero_streak": 2798
+    "zero_streak": 2799
   },
   "aercap": {
     "recent_counts": [
@@ -93,7 +93,7 @@
       0
     ],
     "last_fetched": 0,
-    "zero_streak": 179
+    "zero_streak": 180
   },
   "oman_air": {
     "recent_counts": [
@@ -109,7 +109,7 @@
       0
     ],
     "last_fetched": 0,
-    "zero_streak": 2746
+    "zero_streak": 2747
   },
   "avolon": {
     "recent_counts": [
@@ -125,7 +125,7 @@
       0
     ],
     "last_fetched": 0,
-    "zero_streak": 2802
+    "zero_streak": 2803
   },
   "magnetic": {
     "recent_counts": [
@@ -157,7 +157,7 @@
       0
     ],
     "last_fetched": 0,
-    "zero_streak": 93
+    "zero_streak": 94
   },
   "kuwait_airways": {
     "recent_counts": [
@@ -180,7 +180,7 @@
       100,
       100,
       100,
-      100,
+      99,
       99,
       99,
       99,
@@ -205,7 +205,7 @@
       0
     ],
     "last_fetched": 0,
-    "zero_streak": 74
+    "zero_streak": 75
   },
   "saesl": {
     "recent_counts": [
@@ -243,16 +243,16 @@
     "recent_counts": [
       11,
       11,
-      11,
       10,
       10,
       10,
       10,
       10,
       10,
-      10
+      10,
+      11
     ],
-    "last_fetched": 10,
+    "last_fetched": 11,
     "zero_streak": 0
   },
   "lht": {
@@ -493,7 +493,7 @@
       0
     ],
     "last_fetched": 0,
-    "zero_streak": 1250
+    "zero_streak": 1251
   },
   "aar": {
     "recent_counts": [
@@ -525,7 +525,7 @@
       0
     ],
     "last_fetched": 0,
-    "zero_streak": 1185
+    "zero_streak": 1186
   },
   "boeing": {
     "recent_counts": [
@@ -561,7 +561,6 @@
   },
   "rolls_royce": {
     "recent_counts": [
-      207,
       206,
       206,
       202,
@@ -569,6 +568,7 @@
       200,
       201,
       201,
+      204,
       204,
       204
     ],
@@ -598,13 +598,13 @@
       135,
       135,
       135,
-      135,
       131,
       131,
       131,
-      133
+      133,
+      134
     ],
-    "last_fetched": 133,
+    "last_fetched": 134,
     "zero_streak": 0
   },
   "safran": {
