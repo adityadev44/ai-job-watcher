@@ -29,7 +29,7 @@
       0
     ],
     "last_fetched": 0,
-    "zero_streak": 2806
+    "zero_streak": 2807
   },
   "aercap": {
     "recent_counts": [
@@ -93,7 +93,7 @@
       0
     ],
     "last_fetched": 0,
-    "zero_streak": 187
+    "zero_streak": 188
   },
   "oman_air": {
     "recent_counts": [
@@ -109,7 +109,7 @@
       0
     ],
     "last_fetched": 0,
-    "zero_streak": 2754
+    "zero_streak": 2755
   },
   "avolon": {
     "recent_counts": [
@@ -125,7 +125,7 @@
       0
     ],
     "last_fetched": 0,
-    "zero_streak": 2809
+    "zero_streak": 2810
   },
   "magnetic": {
     "recent_counts": [
@@ -157,7 +157,7 @@
       0
     ],
     "last_fetched": 0,
-    "zero_streak": 100
+    "zero_streak": 101
   },
   "kuwait_airways": {
     "recent_counts": [
@@ -173,7 +173,7 @@
       0
     ],
     "last_fetched": 0,
-    "zero_streak": 2142
+    "zero_streak": 2143
   },
   "emirates": {
     "recent_counts": [
@@ -205,7 +205,7 @@
       0
     ],
     "last_fetched": 0,
-    "zero_streak": 82
+    "zero_streak": 83
   },
   "saesl": {
     "recent_counts": [
@@ -243,7 +243,7 @@
     "recent_counts": [
       10,
       10,
-      10,
+      11,
       11,
       11,
       11,
@@ -265,7 +265,7 @@
       103,
       103,
       103,
-      103,
+      104,
       104
     ],
     "last_fetched": 104,
@@ -324,8 +324,8 @@
       39,
       39,
       39,
-      39,
       0,
+      39,
       39,
       39,
       39,
@@ -493,7 +493,7 @@
       0
     ],
     "last_fetched": 0,
-    "zero_streak": 1257
+    "zero_streak": 1258
   },
   "aar": {
     "recent_counts": [
@@ -525,7 +525,7 @@
       0
     ],
     "last_fetched": 0,
-    "zero_streak": 1193
+    "zero_streak": 1194
   },
   "boeing": {
     "recent_counts": [
@@ -567,12 +567,12 @@
       204,
       204,
       204,
-      204,
       202,
       202,
-      202
+      202,
+      207
     ],
-    "last_fetched": 202,
+    "last_fetched": 207,
     "zero_streak": 0
   },
   "indigo": {
@@ -593,7 +593,6 @@
   },
   "qatar": {
     "recent_counts": [
-      131,
       133,
       134,
       133,
@@ -602,6 +601,7 @@
       135,
       135,
       137,
+      138,
       138
     ],
     "last_fetched": 138,
