@@ -29,7 +29,7 @@
       0
     ],
     "last_fetched": 0,
-    "zero_streak": 2795
+    "zero_streak": 2796
   },
   "aercap": {
     "recent_counts": [
@@ -109,7 +109,7 @@
       0
     ],
     "last_fetched": 0,
-    "zero_streak": 2743
+    "zero_streak": 2744
   },
   "avolon": {
     "recent_counts": [
@@ -125,7 +125,7 @@
       0
     ],
     "last_fetched": 0,
-    "zero_streak": 2799
+    "zero_streak": 2800
   },
   "magnetic": {
     "recent_counts": [
@@ -157,7 +157,7 @@
       0
     ],
     "last_fetched": 0,
-    "zero_streak": 90
+    "zero_streak": 91
   },
   "kuwait_airways": {
     "recent_counts": [
@@ -173,7 +173,7 @@
       0
     ],
     "last_fetched": 0,
-    "zero_streak": 2132
+    "zero_streak": 2133
   },
   "emirates": {
     "recent_counts": [
@@ -183,7 +183,7 @@
       100,
       100,
       100,
-      100,
+      99,
       99,
       99,
       99
@@ -205,7 +205,7 @@
       0
     ],
     "last_fetched": 0,
-    "zero_streak": 71
+    "zero_streak": 72
   },
   "saesl": {
     "recent_counts": [
@@ -246,7 +246,7 @@
       11,
       11,
       11,
-      11,
+      10,
       10,
       10,
       10,
@@ -261,7 +261,7 @@
       109,
       109,
       109,
-      109,
+      103,
       103,
       103,
       103,
@@ -467,7 +467,7 @@
     "recent_counts": [
       139,
       139,
-      139,
+      136,
       136,
       136,
       136,
@@ -493,7 +493,7 @@
       0
     ],
     "last_fetched": 0,
-    "zero_streak": 1247
+    "zero_streak": 1248
   },
   "aar": {
     "recent_counts": [
@@ -525,7 +525,7 @@
       0
     ],
     "last_fetched": 0,
-    "zero_streak": 1182
+    "zero_streak": 1183
   },
   "boeing": {
     "recent_counts": [
@@ -561,7 +561,6 @@
   },
   "rolls_royce": {
     "recent_counts": [
-      207,
       204,
       207,
       207,
@@ -570,6 +569,7 @@
       202,
       200,
       200,
+      201,
       201
     ],
     "last_fetched": 201,
@@ -601,7 +601,7 @@
       135,
       135,
       135,
-      135,
+      131,
       131
     ],
     "last_fetched": 131,
