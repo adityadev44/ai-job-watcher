@@ -29,7 +29,7 @@
       0
     ],
     "last_fetched": 0,
-    "zero_streak": 2803
+    "zero_streak": 2804
   },
   "aercap": {
     "recent_counts": [
@@ -93,7 +93,7 @@
       0
     ],
     "last_fetched": 0,
-    "zero_streak": 184
+    "zero_streak": 185
   },
   "oman_air": {
     "recent_counts": [
@@ -109,7 +109,7 @@
       0
     ],
     "last_fetched": 0,
-    "zero_streak": 2751
+    "zero_streak": 2752
   },
   "avolon": {
     "recent_counts": [
@@ -125,7 +125,7 @@
       0
     ],
     "last_fetched": 0,
-    "zero_streak": 2806
+    "zero_streak": 2807
   },
   "magnetic": {
     "recent_counts": [
@@ -173,7 +173,7 @@
       0
     ],
     "last_fetched": 0,
-    "zero_streak": 2139
+    "zero_streak": 2140
   },
   "emirates": {
     "recent_counts": [
@@ -205,7 +205,7 @@
       0
     ],
     "last_fetched": 0,
-    "zero_streak": 79
+    "zero_streak": 80
   },
   "saesl": {
     "recent_counts": [
@@ -246,7 +246,7 @@
       10,
       10,
       10,
-      10,
+      11,
       11,
       11,
       11,
@@ -327,8 +327,8 @@
       39,
       39,
       39,
-      39,
       0,
+      39,
       39,
       39
     ],
@@ -493,7 +493,7 @@
       0
     ],
     "last_fetched": 0,
-    "zero_streak": 1255
+    "zero_streak": 1256
   },
   "aar": {
     "recent_counts": [
@@ -525,7 +525,7 @@
       0
     ],
     "last_fetched": 0,
-    "zero_streak": 1190
+    "zero_streak": 1191
   },
   "boeing": {
     "recent_counts": [
@@ -561,7 +561,6 @@
   },
   "rolls_royce": {
     "recent_counts": [
-      200,
       201,
       201,
       204,
@@ -570,9 +569,10 @@
       204,
       204,
       204,
-      204
+      204,
+      202
     ],
-    "last_fetched": 204,
+    "last_fetched": 202,
     "zero_streak": 0
   },
   "indigo": {
@@ -593,14 +593,14 @@
   },
   "qatar": {
     "recent_counts": [
+      131,
+      131,
+      131,
+      133,
+      134,
+      133,
+      134,
       135,
-      131,
-      131,
-      131,
-      133,
-      134,
-      133,
-      134,
       135,
       135
     ],
