@@ -29,7 +29,7 @@
       0
     ],
     "last_fetched": 0,
-    "zero_streak": 2802
+    "zero_streak": 2803
   },
   "aercap": {
     "recent_counts": [
@@ -93,7 +93,7 @@
       0
     ],
     "last_fetched": 0,
-    "zero_streak": 183
+    "zero_streak": 184
   },
   "oman_air": {
     "recent_counts": [
@@ -109,7 +109,7 @@
       0
     ],
     "last_fetched": 0,
-    "zero_streak": 2750
+    "zero_streak": 2751
   },
   "avolon": {
     "recent_counts": [
@@ -125,7 +125,7 @@
       0
     ],
     "last_fetched": 0,
-    "zero_streak": 2805
+    "zero_streak": 2806
   },
   "magnetic": {
     "recent_counts": [
@@ -157,7 +157,7 @@
       0
     ],
     "last_fetched": 0,
-    "zero_streak": 97
+    "zero_streak": 98
   },
   "kuwait_airways": {
     "recent_counts": [
@@ -173,7 +173,7 @@
       0
     ],
     "last_fetched": 0,
-    "zero_streak": 2138
+    "zero_streak": 2139
   },
   "emirates": {
     "recent_counts": [
@@ -205,7 +205,7 @@
       0
     ],
     "last_fetched": 0,
-    "zero_streak": 78
+    "zero_streak": 79
   },
   "saesl": {
     "recent_counts": [
@@ -247,7 +247,7 @@
       10,
       10,
       10,
-      10,
+      11,
       11,
       11,
       11
@@ -328,8 +328,8 @@
       39,
       39,
       39,
-      39,
       0,
+      39,
       39
     ],
     "last_fetched": 39,
@@ -493,7 +493,7 @@
       0
     ],
     "last_fetched": 0,
-    "zero_streak": 1254
+    "zero_streak": 1255
   },
   "aar": {
     "recent_counts": [
@@ -525,7 +525,7 @@
       0
     ],
     "last_fetched": 0,
-    "zero_streak": 1189
+    "zero_streak": 1190
   },
   "boeing": {
     "recent_counts": [
@@ -562,9 +562,9 @@
   "rolls_royce": {
     "recent_counts": [
       200,
-      200,
       201,
       201,
+      204,
       204,
       204,
       204,
@@ -594,14 +594,14 @@
   "qatar": {
     "recent_counts": [
       135,
+      131,
+      131,
+      131,
+      133,
+      134,
+      133,
+      134,
       135,
-      131,
-      131,
-      131,
-      133,
-      134,
-      133,
-      134,
       135
     ],
     "last_fetched": 135,
