@@ -1,7 +1,7 @@
 {
   "gatelesis": {
     "recent_counts": [
-      61,
+      62,
       62,
       62,
       62,
@@ -259,7 +259,7 @@
     "recent_counts": [
       106,
       106,
-      106,
+      102,
       102,
       102,
       102,
@@ -433,8 +433,8 @@
   },
   "standardaero": {
     "recent_counts": [
-      277,
       280,
+      281,
       281,
       281,
       281,
@@ -525,7 +525,7 @@
       0
     ],
     "last_fetched": 0,
-    "zero_streak": 1278
+    "zero_streak": 1279
   },
   "boeing": {
     "recent_counts": [
@@ -561,7 +561,6 @@
   },
   "rolls_royce": {
     "recent_counts": [
-      200,
       201,
       201,
       201,
@@ -570,9 +569,10 @@
       202,
       206,
       206,
-      201
+      201,
+      200
     ],
-    "last_fetched": 201,
+    "last_fetched": 200,
     "zero_streak": 0
   },
   "indigo": {
@@ -596,7 +596,7 @@
       139,
       139,
       139,
-      139,
+      133,
       133,
       133,
       133,
