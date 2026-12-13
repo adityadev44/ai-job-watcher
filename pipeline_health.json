@@ -29,7 +29,7 @@
       0
     ],
     "last_fetched": 0,
-    "zero_streak": 2900
+    "zero_streak": 2901
   },
   "aercap": {
     "recent_counts": [
@@ -109,7 +109,7 @@
       0
     ],
     "last_fetched": 0,
-    "zero_streak": 2854
+    "zero_streak": 2855
   },
   "avolon": {
     "recent_counts": [
@@ -125,7 +125,7 @@
       0
     ],
     "last_fetched": 0,
-    "zero_streak": 2910
+    "zero_streak": 2911
   },
   "magnetic": {
     "recent_counts": [
@@ -173,7 +173,7 @@
       0
     ],
     "last_fetched": 0,
-    "zero_streak": 2244
+    "zero_streak": 2245
   },
   "emirates": {
     "recent_counts": [
@@ -205,7 +205,7 @@
       0
     ],
     "last_fetched": 0,
-    "zero_streak": 186
+    "zero_streak": 187
   },
   "saesl": {
     "recent_counts": [
@@ -217,7 +217,7 @@
       36,
       36,
       36,
-      36,
+      35,
       35
     ],
     "last_fetched": 35,
@@ -333,7 +333,7 @@
       0
     ],
     "last_fetched": 0,
-    "zero_streak": 44
+    "zero_streak": 45
   },
   "mtu": {
     "recent_counts": [
@@ -452,8 +452,8 @@
       199,
       199,
       199,
-      199,
       0,
+      199,
       199,
       199,
       199,
@@ -468,7 +468,7 @@
       127,
       127,
       127,
-      127,
+      128,
       128,
       128,
       128,
@@ -493,7 +493,7 @@
       0
     ],
     "last_fetched": 0,
-    "zero_streak": 1353
+    "zero_streak": 1354
   },
   "aar": {
     "recent_counts": [
@@ -525,7 +525,7 @@
       0
     ],
     "last_fetched": 0,
-    "zero_streak": 1295
+    "zero_streak": 1296
   },
   "boeing": {
     "recent_counts": [
@@ -562,7 +562,6 @@
   "rolls_royce": {
     "recent_counts": [
       204,
-      204,
       200,
       200,
       200,
@@ -570,9 +569,10 @@
       202,
       203,
       207,
-      200
+      200,
+      201
     ],
-    "last_fetched": 200,
+    "last_fetched": 201,
     "zero_streak": 0
   },
   "indigo": {
@@ -593,13 +593,13 @@
   },
   "qatar": {
     "recent_counts": [
-      133,
       131,
       131,
       133,
       134,
       136,
       138,
+      139,
       139,
       139,
       139
@@ -634,9 +634,9 @@
       147,
       147,
       147,
-      147
+      146
     ],
-    "last_fetched": 147,
+    "last_fetched": 146,
     "zero_streak": 0
   }
 }
