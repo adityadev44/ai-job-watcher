@@ -3,7 +3,7 @@
     "recent_counts": [
       56,
       56,
-      56,
+      55,
       55,
       55,
       55,
@@ -29,7 +29,7 @@
       0
     ],
     "last_fetched": 0,
-    "zero_streak": 2971
+    "zero_streak": 2972
   },
   "aercap": {
     "recent_counts": [
@@ -93,7 +93,7 @@
       0
     ],
     "last_fetched": 0,
-    "zero_streak": 357
+    "zero_streak": 358
   },
   "oman_air": {
     "recent_counts": [
@@ -109,7 +109,7 @@
       0
     ],
     "last_fetched": 0,
-    "zero_streak": 2928
+    "zero_streak": 2929
   },
   "avolon": {
     "recent_counts": [
@@ -125,7 +125,7 @@
       0
     ],
     "last_fetched": 0,
-    "zero_streak": 2978
+    "zero_streak": 2979
   },
   "magnetic": {
     "recent_counts": [
@@ -173,7 +173,7 @@
       0
     ],
     "last_fetched": 0,
-    "zero_streak": 2313
+    "zero_streak": 2314
   },
   "emirates": {
     "recent_counts": [
@@ -260,7 +260,7 @@
       94,
       94,
       94,
-      94,
+      93,
       93,
       93,
       93,
@@ -434,7 +434,6 @@
   "standardaero": {
     "recent_counts": [
       286,
-      286,
       285,
       285,
       284,
@@ -442,6 +441,7 @@
       284,
       284,
       284,
+      283,
       283
     ],
     "last_fetched": 283,
@@ -465,7 +465,6 @@
   },
   "ammroc": {
     "recent_counts": [
-      139,
       138,
       138,
       138,
@@ -474,9 +473,10 @@
       138,
       138,
       138,
-      138
+      138,
+      139
     ],
-    "last_fetched": 138,
+    "last_fetched": 139,
     "zero_streak": 0
   },
   "fltechnics": {
@@ -493,7 +493,7 @@
       0
     ],
     "last_fetched": 0,
-    "zero_streak": 1424
+    "zero_streak": 1425
   },
   "aar": {
     "recent_counts": [
@@ -525,7 +525,7 @@
       0
     ],
     "last_fetched": 0,
-    "zero_streak": 1366
+    "zero_streak": 1367
   },
   "boeing": {
     "recent_counts": [
@@ -564,15 +564,15 @@
       202,
       202,
       202,
-      202,
       205,
       205,
       208,
       208,
       205,
-      205
+      205,
+      200
     ],
-    "last_fetched": 205,
+    "last_fetched": 200,
     "zero_streak": 0
   },
   "indigo": {
@@ -589,17 +589,17 @@
       0
     ],
     "last_fetched": 0,
-    "zero_streak": 45
+    "zero_streak": 46
   },
   "qatar": {
     "recent_counts": [
       143,
       143,
       143,
-      143,
       144,
       144,
       144,
+      138,
       138,
       138,
       138
@@ -610,7 +610,7 @@
   "safran": {
     "recent_counts": [
       24,
-      24,
+      23,
       23,
       23,
       23,
