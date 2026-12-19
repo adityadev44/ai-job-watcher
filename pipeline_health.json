@@ -29,7 +29,7 @@
       0
     ],
     "last_fetched": 0,
-    "zero_streak": 3000
+    "zero_streak": 3001
   },
   "aercap": {
     "recent_counts": [
@@ -93,7 +93,7 @@
       0
     ],
     "last_fetched": 0,
-    "zero_streak": 384
+    "zero_streak": 385
   },
   "oman_air": {
     "recent_counts": [
@@ -109,7 +109,7 @@
       0
     ],
     "last_fetched": 0,
-    "zero_streak": 2956
+    "zero_streak": 2957
   },
   "avolon": {
     "recent_counts": [
@@ -125,7 +125,7 @@
       0
     ],
     "last_fetched": 0,
-    "zero_streak": 3006
+    "zero_streak": 3007
   },
   "magnetic": {
     "recent_counts": [
@@ -173,7 +173,7 @@
       0
     ],
     "last_fetched": 0,
-    "zero_streak": 2342
+    "zero_streak": 2343
   },
   "emirates": {
     "recent_counts": [
@@ -205,7 +205,7 @@
       0
     ],
     "last_fetched": 0,
-    "zero_streak": 286
+    "zero_streak": 287
   },
   "saesl": {
     "recent_counts": [
@@ -436,9 +436,9 @@
       284,
       284,
       284,
+      0,
+      0,
       284,
-      0,
-      0,
       284,
       284,
       284,
@@ -449,8 +449,8 @@
   },
   "honeywell": {
     "recent_counts": [
-      200,
       0,
+      200,
       200,
       200,
       200,
@@ -465,7 +465,7 @@
   },
   "ammroc": {
     "recent_counts": [
-      0,
+      141,
       141,
       141,
       141,
@@ -493,7 +493,7 @@
       0
     ],
     "last_fetched": 0,
-    "zero_streak": 1452
+    "zero_streak": 1453
   },
   "aar": {
     "recent_counts": [
@@ -525,7 +525,7 @@
       0
     ],
     "last_fetched": 0,
-    "zero_streak": 1396
+    "zero_streak": 1397
   },
   "boeing": {
     "recent_counts": [
@@ -561,7 +561,7 @@
   },
   "rolls_royce": {
     "recent_counts": [
-      201,
+      206,
       206,
       206,
       206,
@@ -589,7 +589,7 @@
       0
     ],
     "last_fetched": 0,
-    "zero_streak": 75
+    "zero_streak": 76
   },
   "qatar": {
     "recent_counts": [
@@ -597,9 +597,9 @@
       131,
       131,
       131,
-      131,
       132,
       132,
+      133,
       133,
       133,
       133
