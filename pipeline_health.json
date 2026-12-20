@@ -29,7 +29,7 @@
       0
     ],
     "last_fetched": 0,
-    "zero_streak": 3021
+    "zero_streak": 3022
   },
   "aercap": {
     "recent_counts": [
@@ -93,7 +93,7 @@
       0
     ],
     "last_fetched": 0,
-    "zero_streak": 405
+    "zero_streak": 406
   },
   "oman_air": {
     "recent_counts": [
@@ -109,7 +109,7 @@
       0
     ],
     "last_fetched": 0,
-    "zero_streak": 2978
+    "zero_streak": 2979
   },
   "avolon": {
     "recent_counts": [
@@ -125,7 +125,7 @@
       0
     ],
     "last_fetched": 0,
-    "zero_streak": 3028
+    "zero_streak": 3029
   },
   "magnetic": {
     "recent_counts": [
@@ -173,14 +173,14 @@
       0
     ],
     "last_fetched": 0,
-    "zero_streak": 2364
+    "zero_streak": 2365
   },
   "emirates": {
     "recent_counts": [
       104,
       104,
       104,
-      104,
+      105,
       105,
       105,
       105,
@@ -205,7 +205,7 @@
       0
     ],
     "last_fetched": 0,
-    "zero_streak": 308
+    "zero_streak": 309
   },
   "saesl": {
     "recent_counts": [
@@ -225,11 +225,11 @@
   },
   "gmr": {
     "recent_counts": [
-      0,
       10,
       0,
       0,
       0,
+      10,
       10,
       10,
       10,
@@ -387,8 +387,8 @@
     "recent_counts": [
       200,
       200,
-      200,
       100,
+      200,
       200,
       200,
       200,
@@ -465,11 +465,11 @@
   },
   "ammroc": {
     "recent_counts": [
-      0,
       141,
       0,
       0,
       0,
+      141,
       141,
       141,
       141,
@@ -493,7 +493,7 @@
       0
     ],
     "last_fetched": 0,
-    "zero_streak": 1474
+    "zero_streak": 1475
   },
   "aar": {
     "recent_counts": [
@@ -525,7 +525,7 @@
       0
     ],
     "last_fetched": 0,
-    "zero_streak": 1418
+    "zero_streak": 1419
   },
   "boeing": {
     "recent_counts": [
@@ -589,17 +589,17 @@
       0
     ],
     "last_fetched": 0,
-    "zero_streak": 98
+    "zero_streak": 99
   },
   "qatar": {
     "recent_counts": [
-      129,
       129,
       132,
       133,
       134,
       134,
       135,
+      136,
       136,
       136,
       136
