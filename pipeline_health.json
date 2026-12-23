@@ -29,7 +29,7 @@
       0
     ],
     "last_fetched": 0,
-    "zero_streak": 3066
+    "zero_streak": 3067
   },
   "aercap": {
     "recent_counts": [
@@ -93,7 +93,7 @@
       0
     ],
     "last_fetched": 0,
-    "zero_streak": 457
+    "zero_streak": 458
   },
   "oman_air": {
     "recent_counts": [
@@ -109,7 +109,7 @@
       0
     ],
     "last_fetched": 0,
-    "zero_streak": 3030
+    "zero_streak": 3031
   },
   "avolon": {
     "recent_counts": [
@@ -125,7 +125,7 @@
       0
     ],
     "last_fetched": 0,
-    "zero_streak": 3076
+    "zero_streak": 3077
   },
   "magnetic": {
     "recent_counts": [
@@ -150,7 +150,7 @@
       1,
       1,
       1,
-      1,
+      2,
       2,
       2,
       2,
@@ -173,11 +173,10 @@
       0
     ],
     "last_fetched": 0,
-    "zero_streak": 2416
+    "zero_streak": 2417
   },
   "emirates": {
     "recent_counts": [
-      104,
       96,
       96,
       96,
@@ -186,6 +185,7 @@
       102,
       102,
       102,
+      103,
       103
     ],
     "last_fetched": 103,
@@ -205,7 +205,7 @@
       0
     ],
     "last_fetched": 0,
-    "zero_streak": 359
+    "zero_streak": 360
   },
   "saesl": {
     "recent_counts": [
@@ -215,7 +215,7 @@
       34,
       34,
       34,
-      34,
+      33,
       33,
       33,
       33
@@ -260,10 +260,10 @@
       99,
       99,
       99,
-      99,
       98,
       98,
       98,
+      97,
       97,
       97,
       97
@@ -292,15 +292,15 @@
       34,
       34,
       34,
-      34,
       37,
       39,
       39,
       39,
       39,
-      40
+      40,
+      35
     ],
-    "last_fetched": 40,
+    "last_fetched": 35,
     "zero_streak": 0
   },
   "saudia_technic": {
@@ -327,12 +327,12 @@
       64,
       64,
       64,
+      0,
+      0,
       64,
-      0,
-      0,
-      64
+      63
     ],
-    "last_fetched": 64,
+    "last_fetched": 63,
     "zero_streak": 0
   },
   "mtu": {
@@ -433,7 +433,7 @@
   },
   "standardaero": {
     "recent_counts": [
-      285,
+      284,
       284,
       284,
       284,
@@ -449,7 +449,7 @@
   },
   "honeywell": {
     "recent_counts": [
-      199,
+      200,
       200,
       200,
       200,
@@ -471,12 +471,12 @@
       146,
       146,
       146,
-      146,
       147,
       147,
-      151
+      151,
+      155
     ],
-    "last_fetched": 151,
+    "last_fetched": 155,
     "zero_streak": 0
   },
   "fltechnics": {
@@ -493,7 +493,7 @@
       0
     ],
     "last_fetched": 0,
-    "zero_streak": 1522
+    "zero_streak": 1523
   },
   "aar": {
     "recent_counts": [
@@ -525,7 +525,7 @@
       0
     ],
     "last_fetched": 0,
-    "zero_streak": 1468
+    "zero_streak": 1469
   },
   "boeing": {
     "recent_counts": [
@@ -564,15 +564,15 @@
       203,
       203,
       203,
-      203,
       202,
       207,
       207,
       207,
       205,
-      205
+      205,
+      201
     ],
-    "last_fetched": 205,
+    "last_fetched": 201,
     "zero_streak": 0
   },
   "indigo": {
@@ -589,11 +589,10 @@
       0
     ],
     "last_fetched": 0,
-    "zero_streak": 151
+    "zero_streak": 152
   },
   "qatar": {
     "recent_counts": [
-      143,
       145,
       146,
       141,
@@ -602,9 +601,10 @@
       143,
       143,
       143,
-      143
+      143,
+      144
     ],
-    "last_fetched": 143,
+    "last_fetched": 144,
     "zero_streak": 0
   },
   "safran": {
