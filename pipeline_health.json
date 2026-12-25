@@ -29,7 +29,7 @@
       0
     ],
     "last_fetched": 0,
-    "zero_streak": 3108
+    "zero_streak": 3109
   },
   "aercap": {
     "recent_counts": [
@@ -93,7 +93,7 @@
       0
     ],
     "last_fetched": 0,
-    "zero_streak": 500
+    "zero_streak": 501
   },
   "oman_air": {
     "recent_counts": [
@@ -109,7 +109,7 @@
       0
     ],
     "last_fetched": 0,
-    "zero_streak": 3071
+    "zero_streak": 3072
   },
   "avolon": {
     "recent_counts": [
@@ -125,7 +125,7 @@
       0
     ],
     "last_fetched": 0,
-    "zero_streak": 3118
+    "zero_streak": 3119
   },
   "magnetic": {
     "recent_counts": [
@@ -173,13 +173,13 @@
       0
     ],
     "last_fetched": 0,
-    "zero_streak": 2456
+    "zero_streak": 2457
   },
   "emirates": {
     "recent_counts": [
       112,
       112,
-      112,
+      113,
       113,
       113,
       113,
@@ -205,7 +205,7 @@
       0
     ],
     "last_fetched": 0,
-    "zero_streak": 402
+    "zero_streak": 403
   },
   "saesl": {
     "recent_counts": [
@@ -229,8 +229,8 @@
       10,
       10,
       10,
-      10,
       0,
+      10,
       10,
       10,
       10,
@@ -330,10 +330,10 @@
       66,
       66,
       66,
-      66
+      0
     ],
-    "last_fetched": 66,
-    "zero_streak": 0
+    "last_fetched": 0,
+    "zero_streak": 1
   },
   "mtu": {
     "recent_counts": [
@@ -468,15 +468,15 @@
       158,
       158,
       158,
-      158,
       160,
       0,
       160,
       160,
       160,
-      160
+      160,
+      156
     ],
-    "last_fetched": 160,
+    "last_fetched": 156,
     "zero_streak": 0
   },
   "fltechnics": {
@@ -493,7 +493,7 @@
       0
     ],
     "last_fetched": 0,
-    "zero_streak": 1563
+    "zero_streak": 1564
   },
   "aar": {
     "recent_counts": [
@@ -525,7 +525,7 @@
       0
     ],
     "last_fetched": 0,
-    "zero_streak": 1509
+    "zero_streak": 1510
   },
   "boeing": {
     "recent_counts": [
@@ -589,7 +589,7 @@
       0
     ],
     "last_fetched": 0,
-    "zero_streak": 195
+    "zero_streak": 196
   },
   "qatar": {
     "recent_counts": [
