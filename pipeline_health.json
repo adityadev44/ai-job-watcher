@@ -29,7 +29,7 @@
       0
     ],
     "last_fetched": 0,
-    "zero_streak": 3123
+    "zero_streak": 3124
   },
   "aercap": {
     "recent_counts": [
@@ -93,7 +93,7 @@
       0
     ],
     "last_fetched": 0,
-    "zero_streak": 515
+    "zero_streak": 516
   },
   "oman_air": {
     "recent_counts": [
@@ -109,7 +109,7 @@
       0
     ],
     "last_fetched": 0,
-    "zero_streak": 3085
+    "zero_streak": 3086
   },
   "avolon": {
     "recent_counts": [
@@ -125,7 +125,7 @@
       0
     ],
     "last_fetched": 0,
-    "zero_streak": 3131
+    "zero_streak": 3132
   },
   "magnetic": {
     "recent_counts": [
@@ -173,7 +173,7 @@
       0
     ],
     "last_fetched": 0,
-    "zero_streak": 2470
+    "zero_streak": 2471
   },
   "emirates": {
     "recent_counts": [
@@ -205,7 +205,7 @@
       0
     ],
     "last_fetched": 0,
-    "zero_streak": 417
+    "zero_streak": 418
   },
   "saesl": {
     "recent_counts": [
@@ -321,13 +321,13 @@
   },
   "ethiopian": {
     "recent_counts": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
       66,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
       66,
       66,
       66
@@ -437,8 +437,8 @@
       286,
       286,
       286,
-      286,
       0,
+      286,
       286,
       286,
       286,
@@ -493,7 +493,7 @@
       0
     ],
     "last_fetched": 0,
-    "zero_streak": 1577
+    "zero_streak": 1578
   },
   "aar": {
     "recent_counts": [
@@ -525,7 +525,7 @@
       0
     ],
     "last_fetched": 0,
-    "zero_streak": 1523
+    "zero_streak": 1524
   },
   "boeing": {
     "recent_counts": [
@@ -562,7 +562,6 @@
   "rolls_royce": {
     "recent_counts": [
       205,
-      205,
       207,
       207,
       207,
@@ -570,9 +569,10 @@
       207,
       207,
       206,
-      206
+      206,
+      204
     ],
-    "last_fetched": 206,
+    "last_fetched": 204,
     "zero_streak": 0
   },
   "indigo": {
@@ -589,16 +589,16 @@
       0
     ],
     "last_fetched": 0,
-    "zero_streak": 210
+    "zero_streak": 211
   },
   "qatar": {
     "recent_counts": [
-      133,
       130,
       130,
       130,
       130,
       130,
+      131,
       131,
       131,
       131,
