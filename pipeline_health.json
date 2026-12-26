@@ -29,7 +29,7 @@
       0
     ],
     "last_fetched": 0,
-    "zero_streak": 3121
+    "zero_streak": 3122
   },
   "aercap": {
     "recent_counts": [
@@ -93,7 +93,7 @@
       0
     ],
     "last_fetched": 0,
-    "zero_streak": 513
+    "zero_streak": 514
   },
   "oman_air": {
     "recent_counts": [
@@ -109,7 +109,7 @@
       0
     ],
     "last_fetched": 0,
-    "zero_streak": 3083
+    "zero_streak": 3084
   },
   "avolon": {
     "recent_counts": [
@@ -125,7 +125,7 @@
       0
     ],
     "last_fetched": 0,
-    "zero_streak": 3129
+    "zero_streak": 3130
   },
   "magnetic": {
     "recent_counts": [
@@ -173,7 +173,7 @@
       0
     ],
     "last_fetched": 0,
-    "zero_streak": 2468
+    "zero_streak": 2469
   },
   "emirates": {
     "recent_counts": [
@@ -205,7 +205,7 @@
       0
     ],
     "last_fetched": 0,
-    "zero_streak": 415
+    "zero_streak": 416
   },
   "saesl": {
     "recent_counts": [
@@ -322,7 +322,6 @@
   "ethiopian": {
     "recent_counts": [
       0,
-      0,
       66,
       0,
       0,
@@ -330,6 +329,7 @@
       0,
       0,
       0,
+      66,
       66
     ],
     "last_fetched": 66,
@@ -439,8 +439,8 @@
       286,
       286,
       286,
-      286,
       0,
+      286,
       286,
       286
     ],
@@ -493,7 +493,7 @@
       0
     ],
     "last_fetched": 0,
-    "zero_streak": 1575
+    "zero_streak": 1576
   },
   "aar": {
     "recent_counts": [
@@ -525,7 +525,7 @@
       0
     ],
     "last_fetched": 0,
-    "zero_streak": 1521
+    "zero_streak": 1522
   },
   "boeing": {
     "recent_counts": [
@@ -562,7 +562,6 @@
   "rolls_royce": {
     "recent_counts": [
       200,
-      200,
       205,
       205,
       207,
@@ -570,9 +569,10 @@
       207,
       207,
       207,
-      207
+      207,
+      206
     ],
-    "last_fetched": 207,
+    "last_fetched": 206,
     "zero_streak": 0
   },
   "indigo": {
@@ -589,18 +589,18 @@
       0
     ],
     "last_fetched": 0,
-    "zero_streak": 208
+    "zero_streak": 209
   },
   "qatar": {
     "recent_counts": [
       133,
       133,
-      133,
       130,
       130,
       130,
       130,
       130,
+      131,
       131,
       131
     ],
