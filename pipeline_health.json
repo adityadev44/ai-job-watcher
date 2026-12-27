@@ -8,12 +8,12 @@
       57,
       57,
       57,
-      57,
+      0,
       0,
       0
     ],
     "last_fetched": 0,
-    "zero_streak": 2
+    "zero_streak": 3
   },
   "smbc_aviation": {
     "recent_counts": [
@@ -29,7 +29,7 @@
       0
     ],
     "last_fetched": 0,
-    "zero_streak": 3132
+    "zero_streak": 3133
   },
   "aercap": {
     "recent_counts": [
@@ -93,7 +93,7 @@
       0
     ],
     "last_fetched": 0,
-    "zero_streak": 524
+    "zero_streak": 525
   },
   "oman_air": {
     "recent_counts": [
@@ -109,7 +109,7 @@
       0
     ],
     "last_fetched": 0,
-    "zero_streak": 3095
+    "zero_streak": 3096
   },
   "avolon": {
     "recent_counts": [
@@ -125,7 +125,7 @@
       0
     ],
     "last_fetched": 0,
-    "zero_streak": 3140
+    "zero_streak": 3141
   },
   "magnetic": {
     "recent_counts": [
@@ -173,7 +173,7 @@
       0
     ],
     "last_fetched": 0,
-    "zero_streak": 2479
+    "zero_streak": 2480
   },
   "emirates": {
     "recent_counts": [
@@ -185,7 +185,7 @@
       110,
       110,
       110,
-      110,
+      109,
       109
     ],
     "last_fetched": 109,
@@ -205,7 +205,7 @@
       0
     ],
     "last_fetched": 0,
-    "zero_streak": 426
+    "zero_streak": 427
   },
   "saesl": {
     "recent_counts": [
@@ -493,7 +493,7 @@
       0
     ],
     "last_fetched": 0,
-    "zero_streak": 1586
+    "zero_streak": 1587
   },
   "aar": {
     "recent_counts": [
@@ -525,7 +525,7 @@
       0
     ],
     "last_fetched": 0,
-    "zero_streak": 1533
+    "zero_streak": 1534
   },
   "boeing": {
     "recent_counts": [
@@ -562,7 +562,6 @@
   "rolls_royce": {
     "recent_counts": [
       204,
-      204,
       203,
       203,
       207,
@@ -570,6 +569,7 @@
       203,
       203,
       201,
+      204,
       204
     ],
     "last_fetched": 204,
@@ -589,7 +589,7 @@
       0
     ],
     "last_fetched": 0,
-    "zero_streak": 220
+    "zero_streak": 221
   },
   "qatar": {
     "recent_counts": [
@@ -602,9 +602,9 @@
       131,
       131,
       131,
-      131
+      130
     ],
-    "last_fetched": 131,
+    "last_fetched": 130,
     "zero_streak": 0
   },
   "safran": {
