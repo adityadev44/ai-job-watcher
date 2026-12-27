@@ -5,7 +5,7 @@
       0,
       0,
       0,
-      0,
+      57,
       57,
       57,
       57,
@@ -29,7 +29,7 @@
       0
     ],
     "last_fetched": 0,
-    "zero_streak": 3141
+    "zero_streak": 3142
   },
   "aercap": {
     "recent_counts": [
@@ -93,7 +93,7 @@
       0
     ],
     "last_fetched": 0,
-    "zero_streak": 532
+    "zero_streak": 533
   },
   "oman_air": {
     "recent_counts": [
@@ -109,7 +109,7 @@
       0
     ],
     "last_fetched": 0,
-    "zero_streak": 3105
+    "zero_streak": 3106
   },
   "avolon": {
     "recent_counts": [
@@ -125,7 +125,7 @@
       0
     ],
     "last_fetched": 0,
-    "zero_streak": 3150
+    "zero_streak": 3151
   },
   "magnetic": {
     "recent_counts": [
@@ -173,7 +173,7 @@
       0
     ],
     "last_fetched": 0,
-    "zero_streak": 2489
+    "zero_streak": 2490
   },
   "emirates": {
     "recent_counts": [
@@ -182,7 +182,7 @@
       109,
       109,
       109,
-      109,
+      110,
       110,
       110,
       110,
@@ -205,7 +205,7 @@
       0
     ],
     "last_fetched": 0,
-    "zero_streak": 436
+    "zero_streak": 437
   },
   "saesl": {
     "recent_counts": [
@@ -233,11 +233,11 @@
       10,
       10,
       10,
-      10,
-      0
+      0,
+      10
     ],
-    "last_fetched": 0,
-    "zero_streak": 1
+    "last_fetched": 10,
+    "zero_streak": 0
   },
   "gulf_air": {
     "recent_counts": [
@@ -248,7 +248,7 @@
       5,
       5,
       5,
-      5,
+      7,
       7,
       7
     ],
@@ -493,7 +493,7 @@
       0
     ],
     "last_fetched": 0,
-    "zero_streak": 1595
+    "zero_streak": 1596
   },
   "aar": {
     "recent_counts": [
@@ -525,7 +525,7 @@
       0
     ],
     "last_fetched": 0,
-    "zero_streak": 1543
+    "zero_streak": 1544
   },
   "boeing": {
     "recent_counts": [
@@ -561,11 +561,11 @@
   },
   "rolls_royce": {
     "recent_counts": [
-      204,
       201,
       201,
       201,
       202,
+      201,
       201,
       201,
       201,
@@ -589,11 +589,10 @@
       0
     ],
     "last_fetched": 0,
-    "zero_streak": 230
+    "zero_streak": 231
   },
   "qatar": {
     "recent_counts": [
-      130,
       130,
       130,
       131,
@@ -602,6 +601,7 @@
       135,
       135,
       135,
+      139,
       139
     ],
     "last_fetched": 139,
