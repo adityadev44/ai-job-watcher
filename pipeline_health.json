@@ -6,14 +6,14 @@
       57,
       57,
       57,
-      57,
+      0,
       0,
       0,
       0,
       0
     ],
     "last_fetched": 0,
-    "zero_streak": 4
+    "zero_streak": 5
   },
   "smbc_aviation": {
     "recent_counts": [
@@ -29,7 +29,7 @@
       0
     ],
     "last_fetched": 0,
-    "zero_streak": 3133
+    "zero_streak": 3134
   },
   "aercap": {
     "recent_counts": [
@@ -93,7 +93,7 @@
       0
     ],
     "last_fetched": 0,
-    "zero_streak": 526
+    "zero_streak": 527
   },
   "oman_air": {
     "recent_counts": [
@@ -109,7 +109,7 @@
       0
     ],
     "last_fetched": 0,
-    "zero_streak": 3097
+    "zero_streak": 3098
   },
   "avolon": {
     "recent_counts": [
@@ -125,7 +125,7 @@
       0
     ],
     "last_fetched": 0,
-    "zero_streak": 3142
+    "zero_streak": 3143
   },
   "magnetic": {
     "recent_counts": [
@@ -173,7 +173,7 @@
       0
     ],
     "last_fetched": 0,
-    "zero_streak": 2481
+    "zero_streak": 2482
   },
   "emirates": {
     "recent_counts": [
@@ -183,7 +183,7 @@
       110,
       110,
       110,
-      110,
+      109,
       109,
       109,
       109
@@ -205,7 +205,7 @@
       0
     ],
     "last_fetched": 0,
-    "zero_streak": 428
+    "zero_streak": 429
   },
   "saesl": {
     "recent_counts": [
@@ -493,7 +493,7 @@
       0
     ],
     "last_fetched": 0,
-    "zero_streak": 1588
+    "zero_streak": 1589
   },
   "aar": {
     "recent_counts": [
@@ -525,7 +525,7 @@
       0
     ],
     "last_fetched": 0,
-    "zero_streak": 1535
+    "zero_streak": 1536
   },
   "boeing": {
     "recent_counts": [
@@ -562,7 +562,6 @@
   "rolls_royce": {
     "recent_counts": [
       203,
-      203,
       207,
       207,
       203,
@@ -570,6 +569,7 @@
       201,
       204,
       204,
+      201,
       201
     ],
     "last_fetched": 201,
@@ -589,7 +589,7 @@
       0
     ],
     "last_fetched": 0,
-    "zero_streak": 222
+    "zero_streak": 223
   },
   "qatar": {
     "recent_counts": [
@@ -600,7 +600,7 @@
       131,
       131,
       131,
-      131,
+      130,
       130,
       130
     ],
