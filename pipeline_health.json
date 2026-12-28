@@ -29,7 +29,7 @@
       0
     ],
     "last_fetched": 0,
-    "zero_streak": 3151
+    "zero_streak": 3152
   },
   "aercap": {
     "recent_counts": [
@@ -93,7 +93,7 @@
       0
     ],
     "last_fetched": 0,
-    "zero_streak": 541
+    "zero_streak": 542
   },
   "oman_air": {
     "recent_counts": [
@@ -109,7 +109,7 @@
       0
     ],
     "last_fetched": 0,
-    "zero_streak": 3115
+    "zero_streak": 3116
   },
   "avolon": {
     "recent_counts": [
@@ -125,7 +125,7 @@
       0
     ],
     "last_fetched": 0,
-    "zero_streak": 3159
+    "zero_streak": 3160
   },
   "magnetic": {
     "recent_counts": [
@@ -173,7 +173,7 @@
       0
     ],
     "last_fetched": 0,
-    "zero_streak": 2498
+    "zero_streak": 2499
   },
   "emirates": {
     "recent_counts": [
@@ -185,7 +185,7 @@
       110,
       110,
       110,
-      110,
+      107,
       107
     ],
     "last_fetched": 107,
@@ -205,7 +205,7 @@
       0
     ],
     "last_fetched": 0,
-    "zero_streak": 445
+    "zero_streak": 446
   },
   "saesl": {
     "recent_counts": [
@@ -232,8 +232,8 @@
       10,
       10,
       10,
-      10,
       0,
+      10,
       10
     ],
     "last_fetched": 10,
@@ -465,7 +465,6 @@
   },
   "ammroc": {
     "recent_counts": [
-      0,
       155,
       155,
       155,
@@ -474,6 +473,7 @@
       154,
       154,
       0,
+      154,
       154
     ],
     "last_fetched": 154,
@@ -493,7 +493,7 @@
       0
     ],
     "last_fetched": 0,
-    "zero_streak": 1604
+    "zero_streak": 1605
   },
   "aar": {
     "recent_counts": [
@@ -525,7 +525,7 @@
       0
     ],
     "last_fetched": 0,
-    "zero_streak": 1552
+    "zero_streak": 1553
   },
   "boeing": {
     "recent_counts": [
@@ -589,7 +589,7 @@
       0
     ],
     "last_fetched": 0,
-    "zero_streak": 240
+    "zero_streak": 241
   },
   "qatar": {
     "recent_counts": [
@@ -602,9 +602,9 @@
       139,
       139,
       139,
-      139
+      140
     ],
-    "last_fetched": 139,
+    "last_fetched": 140,
     "zero_streak": 0
   },
   "safran": {
