@@ -29,7 +29,7 @@
       0
     ],
     "last_fetched": 0,
-    "zero_streak": 3242
+    "zero_streak": 3243
   },
   "aercap": {
     "recent_counts": [
@@ -109,7 +109,7 @@
       0
     ],
     "last_fetched": 0,
-    "zero_streak": 3202
+    "zero_streak": 3203
   },
   "avolon": {
     "recent_counts": [
@@ -125,7 +125,7 @@
       0
     ],
     "last_fetched": 0,
-    "zero_streak": 3245
+    "zero_streak": 3246
   },
   "magnetic": {
     "recent_counts": [
@@ -173,7 +173,7 @@
       0
     ],
     "last_fetched": 0,
-    "zero_streak": 2582
+    "zero_streak": 2583
   },
   "emirates": {
     "recent_counts": [
@@ -183,7 +183,7 @@
       94,
       94,
       94,
-      94,
+      83,
       83,
       83,
       83
@@ -205,7 +205,7 @@
       0
     ],
     "last_fetched": 0,
-    "zero_streak": 534
+    "zero_streak": 535
   },
   "saesl": {
     "recent_counts": [
@@ -261,7 +261,7 @@
       63,
       63,
       63,
-      63,
+      61,
       61,
       61,
       61,
@@ -293,7 +293,7 @@
       29,
       29,
       29,
-      29,
+      28,
       28,
       28,
       28,
@@ -354,7 +354,7 @@
   "air_india": {
     "recent_counts": [
       14,
-      14,
+      13,
       13,
       13,
       13,
@@ -467,7 +467,7 @@
     "recent_counts": [
       139,
       139,
-      139,
+      127,
       127,
       127,
       127,
@@ -525,7 +525,7 @@
       0
     ],
     "last_fetched": 0,
-    "zero_streak": 1643
+    "zero_streak": 1644
   },
   "boeing": {
     "recent_counts": [
@@ -565,14 +565,14 @@
       203,
       203,
       203,
-      203,
       206,
       206,
       203,
       201,
-      201
+      201,
+      202
     ],
-    "last_fetched": 201,
+    "last_fetched": 202,
     "zero_streak": 0
   },
   "indigo": {
@@ -589,7 +589,7 @@
       0
     ],
     "last_fetched": 0,
-    "zero_streak": 43
+    "zero_streak": 44
   },
   "qatar": {
     "recent_counts": [
@@ -600,7 +600,7 @@
       99,
       99,
       99,
-      99,
+      97,
       97,
       97
     ],
@@ -632,7 +632,7 @@
       139,
       139,
       139,
-      139,
+      138,
       138,
       138
     ],
